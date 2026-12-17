@@ -1,6 +1,6 @@
 {
   "program": "Mr. Caddy",
-  "version": "1.6.4",
-  "release_notes": "Improved hole note alerts and enlarged Tee and Apparel checkboxes.",
-  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/MrCaddy-v1.6.4/MrCaddySetup_V1.6.4.0.exe"
+  "version": "1.6.5",
+  "release_notes": "Added automatic software update checking and manual Check for Updates in Settings.",
+  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/MrCaddy-v1.6.5/MrCaddySetup_V1.6.5.0.exe"
 }
