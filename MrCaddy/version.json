@@ -1,6 +1,6 @@
 {
   "program": "Mr. Caddy",
-  "version": "1.6.5",
-  "release_notes": "Added automatic software update checking and manual Check for Updates in Settings.",
-  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/MrCaddy-v1.6.5/MrCaddySetup_V1.6.5.0.exe"
+  "version": "1.6.6",
+  "release_notes": "Custom spin percentages, WGT club selection, mapping and calibration CSV import/export, duplicate protection, automatic database backups, improved wind warnings and updated help manual.",
+  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/V1.6.6/MrCaddySetup_V1.6.6.0.exe"
 }
