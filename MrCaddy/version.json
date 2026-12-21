@@ -1,6 +1,6 @@
 {
   "program": "Mr. Caddy",
-  "version": "1.6.7",
-  "release_notes": "Added direct Calibration Manager access, flashing calibrated club recommendations, spin asterisk indicators, improved calibration detection and updated PDF help manual.",
-  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/V1.6.7/MrCaddySetup_V1.6.7.0.exe"
+  "version": "1.6.8",
+  "release_notes": "Added F9 wind indicator calibration, capture preview, automatic WGT window tracking, resize warnings, and updated PDF help manual.",
+  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/V1.6.8/MrCaddySetup_V1.6.8.0.exe"
 }
