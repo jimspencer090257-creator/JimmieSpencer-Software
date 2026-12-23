@@ -1,6 +1,6 @@
 {
   "program": "Mr. Caddy",
-  "version": "1.6.8",
-  "release_notes": "Added F9 wind indicator calibration, capture preview, automatic WGT window tracking, resize warnings, and updated PDF help manual.",
-  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/V1.6.8/MrCaddySetup_V1.6.8.0.exe"
+  "version": "1.6.9",
+  "release_notes": "New wind and power gauges, interactive power selection, meter calibration and updated PDF help manual.",
+  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/MrCaddy-v1.6.9/MrCaddySetup_V1.6.9.0.exe"
 }
