@@ -1,6 +1,6 @@
 {
   "program": "Mr. Caddy",
-  "version": "1.6.9",
-  "release_notes": "New wind and power gauges, interactive power selection, meter calibration and updated PDF help manual.",
-  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/MrCaddy-v1.6.9/MrCaddySetup_V1.6.9.0.exe"
+  "version": "1.7.0",
+  "release_notes": "Selectable Cosine and Percentage wind calculations, corrected version display and updated PDF help manual.",
+  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/MrCaddy-v1.7.0/MrCaddySetup_V1.7.0.0.exe"
 }
