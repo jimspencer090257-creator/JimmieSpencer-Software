@@ -1,6 +1,6 @@
 {
   "program": "Mr. Caddy",
-  "version": "1.7.2",
-  "release_notes": "New Condensed Display with hole notes, Club Alternatives, shot-type wind calibration, improved window layout and updated Help.",
-  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/MrCaddy-v1.7.2/MrCaddySetup_V1.7.2.0.exe"
+  "version": "1.7.3",
+  "release_notes": "Added closest mapped shot recommendations with 75% spin priority and estimated short or long yardage.",
+  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/MrCaddy-v1.7.3/MrCaddySetup_V1.7.3.0.exe"
 }
