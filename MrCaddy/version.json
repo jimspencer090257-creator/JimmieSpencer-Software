@@ -1,6 +1,6 @@
 {
   "program": "Mr. Caddy",
-  "version": "1.7.4",
-  "release_notes": "Improved club recommendations and longest mapped shot selection. Removed unsuitable club suggestions.",
-  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/MrCaddy-v1.7.4/MrCaddySetup_V1.7.4.0.exe"
+  "version": "1.7.5",
+  "release_notes": "Inactive clubs are now highlighted in bold red text for easier identification in My Clubs.",
+  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/MrCaddy-v1.7.5/MrCaddySetup_V1.7.5.0.exe"
 }
