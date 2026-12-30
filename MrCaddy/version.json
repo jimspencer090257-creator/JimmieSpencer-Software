@@ -1,6 +1,6 @@
 {
   "program": "Mr. Caddy",
-  "version": "1.7.7",
-  "release_notes": "Added direct power adjustments, automatic yardage calibration reset, Tee ON reminder beep, and improved Calibration Manager.",
-  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/MrCaddy-v1.7.7/MrCaddySetup_V1.7.7.0.exe"
+  "version": "1.7.8",
+  "release_notes": "Added automatic hole advancement, automatic Condensed mode, and closest mapped club alternatives within 10 yards of the adjusted target.",
+  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/MrCaddy-v1.7.8/MrCaddySetup_V1.7.8.0.exe"
 }
