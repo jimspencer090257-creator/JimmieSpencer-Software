@@ -1,6 +1,6 @@
 {
   "program": "Mr. Caddy",
-  "version": "1.7.6",
-  "release_notes": "Added Quick Shot Mapping, database backup and restore, automatic per-hole Tee settings, driver restrictions, improved longest mapped club selection, yellow distance warnings, and updated help.",
-  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/MrCaddy-v1.7.6/MrCaddySetup_V1.7.6.0.exe"
+  "version": "1.7.7",
+  "release_notes": "Added direct power adjustments, automatic yardage calibration reset, Tee ON reminder beep, and improved Calibration Manager.",
+  "download_url": "https://github.com/jimspencer090257-creator/JimmieSpencer-Software/releases/download/MrCaddy-v1.7.7/MrCaddySetup_V1.7.7.0.exe"
 }
